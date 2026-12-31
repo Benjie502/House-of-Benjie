@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,52 +6,369 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Visit the Home Office at House of Benjie and discover the story behind JWb Cabinet Planner.">
 <title>Home Office | House of Benjie</title>
+
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Georgia,serif;background:#f4efe7;color:#2d2119}
-.hero{min-height:100svh;display:flex;align-items:center;padding:clamp(20px,5vw,85px);background:linear-gradient(90deg,rgba(25,18,13,.79) 0%,rgba(25,18,13,.54) 46%,rgba(25,18,13,.08) 100%),url('images/home-office.svg') center/cover no-repeat}
+
+.hero{
+    min-height:100svh;
+    display:flex;
+    align-items:center;
+    padding:clamp(20px,5vw,85px);
+    background:linear-gradient(90deg,rgba(25,18,13,.79) 0%,rgba(25,18,13,.54) 46%,rgba(25,18,13,.08) 100%),url('images/home-office.svg') center/cover no-repeat;
+}
+
 .intro{max-width:680px;color:#fff7e9}
-.eyebrow{font-family:Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#f4ce8c;font-size:14px;font-weight:bold}
-h1{font-size:clamp(52px,8vw,110px);font-weight:normal;line-height:1.05;margin:18px 0}
-.lead{font-size:clamp(21px,2.3vw,31px);line-height:1.5;max-width:620px}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-.action{display:inline-block;padding:16px 26px;border:1px solid #e7c995;color:#2c1b11;background:#e7c995;text-decoration:none;font-family:Arial,sans-serif;font-size:16px;font-weight:700;border-radius:4px}
-.action.secondary{background:rgba(25,18,13,.35);color:#fff4db}
-.action:focus-visible,a:focus-visible{outline:3px solid #d8a447;outline-offset:4px}
-main{max-width:1050px;margin:auto;padding:80px 24px}
+
+.eyebrow{
+    font-family:Arial,sans-serif;
+    letter-spacing:.25em;
+    text-transform:uppercase;
+    color:#f4ce8c;
+    font-size:14px;
+    font-weight:bold;
+}
+
+h1{
+    font-size:clamp(52px,8vw,110px);
+    font-weight:normal;
+    line-height:1.05;
+    margin:18px 0;
+}
+
+.lead{
+    font-size:clamp(21px,2.3vw,31px);
+    line-height:1.5;
+    max-width:620px;
+}
+
+.actions{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+    margin-top:32px;
+}
+
+.action{
+    display:inline-block;
+    padding:16px 26px;
+    border:1px solid #e7c995;
+    color:#2c1b11;
+    background:#e7c995;
+    text-decoration:none;
+    font-family:Arial,sans-serif;
+    font-size:16px;
+    font-weight:700;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+.action.secondary{
+    background:rgba(25,18,13,.35);
+    color:#fff4db;
+}
+
+.action:focus-visible,
+a:focus-visible,
+input:focus-visible{
+    outline:3px solid #d8a447;
+    outline-offset:4px;
+}
+
+main{
+    max-width:1050px;
+    margin:auto;
+    padding:80px 24px;
+}
+
 section{margin-bottom:75px}
-h2{font-size:clamp(32px,4vw,49px);font-weight:normal}
-p{font-size:21px;line-height:1.8}
-.note{background:#eee4d6;padding:24px 32px;border-left:4px solid #987448}
-.footer{background:#2e2119;color:#f7e9d3;text-align:center;padding:28px}
+
+h2{
+    font-size:clamp(32px,4vw,49px);
+    font-weight:normal;
+}
+
+p{
+    font-size:21px;
+    line-height:1.8;
+}
+
+.note{
+    background:#eee4d6;
+    padding:24px 32px;
+    border-left:4px solid #987448;
+}
+
+/* JWb Staff Download Terminal */
+
+.staff-terminal{
+    background:#06162b;
+    color:#fff7e9;
+    padding:clamp(24px,5vw,48px);
+    border-top:4px solid #d8b66c;
+    border-bottom:4px solid #d8b66c;
+}
+
+.staff-terminal h2{
+    color:#e7c995;
+    margin-top:15px;
+}
+
+.staff-terminal label{
+    display:block;
+    font-family:Arial,sans-serif;
+    font-size:16px;
+    font-weight:bold;
+    color:#e7c995;
+}
+
+.staff-terminal input{
+    display:block;
+    width:100%;
+    max-width:500px;
+    padding:16px;
+    margin:14px 0 22px;
+    font-family:Arial,sans-serif;
+    font-size:18px;
+    border:1px solid #d8b66c;
+    border-radius:4px;
+    background:#fff;
+    color:#06162b;
+}
+
+.staff-terminal .instruction{
+    font-size:16px;
+    color:#d4dce6;
+}
+
+.staff-terminal .action{
+    margin-top:8px;
+}
+
+.footer{
+    background:#2e2119;
+    color:#f7e9d3;
+    text-align:center;
+    padding:28px;
+}
+
 .footer a{color:#f7d69d}
-@media(max-width:700px){.hero{background-position:62% center;background-image:linear-gradient(90deg,rgba(25,18,13,.86),rgba(25,18,13,.58)),url('images/home-office.svg')}.lead{font-size:20px}main{padding-top:50px}p{font-size:18px}.action{width:100%;text-align:center}}
+
+@media(max-width:700px){
+
+    .hero{
+        background-position:62% center;
+        background-image:linear-gradient(90deg,rgba(25,18,13,.86),rgba(25,18,13,.58)),url('images/home-office.svg');
+    }
+
+    .lead{font-size:20px}
+    main{padding-top:50px}
+    p{font-size:18px}
+
+    .action{
+        width:100%;
+        text-align:center;
+    }
+}
 </style>
 </head>
+
 <body>
+
 <header class="hero">
-<div class="intro">
-<div class="eyebrow">House of Benjie · Home Office</div>
-<h1>Welcome to the Home Office</h1>
-<p class="lead">Where craftsmanship, thoughtful design, and innovation find a home. Discover the story behind JWb Cabinet Planner.</p>
-<div class="actions"><a class="action" href="#story">Discover the Story</a><a class="action secondary" href="#planner">Explore the Planner</a></div>
-</div>
+
+    <div class="intro">
+
+        <div class="eyebrow">
+            House of Benjie · Home Office
+        </div>
+
+        <h1>Welcome to the Home Office</h1>
+
+        <p class="lead">
+            Where craftsmanship, thoughtful design, and
+            innovation find a home. Discover the story
+            behind JWb Cabinet Planner.
+        </p>
+
+        <div class="actions">
+
+            <a class="action" href="#story">
+                Discover the Story
+            </a>
+
+            <a class="action secondary" href="#planner">
+                Explore the Planner
+            </a>
+
+            <a class="action secondary" href="#tutorials">
+                Video Tutorials
+            </a>
+
+            <a class="action secondary" href="#staff-access">
+                JWb Staff Access
+            </a>
+
+        </div>
+
+    </div>
+
 </header>
+
 <main>
-<section id="story">
-<div class="eyebrow" style="color:#815c35">The story comes first</div>
-<h2>Every creation has a beginning.</h2>
-<p>JWb Cabinet Planner grew out of the work and experience of Journey Woodblock. Its story is more than the story of software, and it deserves to be told in full.</p>
-<p class="note">The personal story behind the application is being prepared for publication here. Before any purchase invitation, our guests will have a chance to learn why this creation matters.</p>
-</section>
-<section id="planner">
-<div class="eyebrow" style="color:#815c35">A creation of Journey Woodblock</div>
-<h2>JWb Cabinet Planner</h2>
-<p>Cabinet design, materials, drawings, costing, and production preparation in a Windows application developed through hands-on cabinet-making experience.</p>
-<p class="note"><strong>Public release in preparation.</strong> Our team is testing the software while we prepare secure subscriptions, licensing, installation instructions, and downloads. Purchasing and public downloads are not yet enabled.</p>
-</section>
+
+    <!-- THE STORY -->
+
+    <section id="story">
+
+        <div class="eyebrow" style="color:#815c35">
+            The story comes first
+        </div>
+
+        <h2>Every creation has a beginning.</h2>
+
+        <p>
+            JWb Cabinet Planner grew out of the work and
+            experience of Journey Woodblock. Its story is
+            more than the story of software, and it
+            deserves to be told in full.
+        </p>
+
+        <p class="note">
+            The personal story behind the application is
+            being prepared for publication here. Before
+            any purchase invitation, our guests will have
+            a chance to learn why this creation matters.
+        </p>
+
+    </section>
+
+    <!-- THE CABINET PLANNER -->
+
+    <section id="planner">
+
+        <div class="eyebrow" style="color:#815c35">
+            A creation of Journey Woodblock
+        </div>
+
+        <h2>JWb Cabinet Planner</h2>
+
+        <p>
+            Cabinet design, materials, drawings, costing,
+            and production preparation in a Windows
+            application developed through hands-on
+            cabinet-making experience.
+        </p>
+
+        <p class="note">
+            <strong>Public release in preparation.</strong>
+            Public subscriptions and purchasing are not
+            yet available. Authorized Journey Woodblock
+            staff will receive access through our
+            protected distribution system.
+        </p>
+
+    </section>
+
+    <!-- VIDEO TUTORIALS -->
+
+    <section id="tutorials">
+
+        <div class="eyebrow" style="color:#815c35">
+            One Language
+        </div>
+
+        <h2>Learn JWb Cabinet Planner</h2>
+
+        <p>
+            Discover how JWb Cabinet Planner brings
+            cabinet design and production together
+            through practical woodworking knowledge.
+        </p>
+
+        <p class="note">
+            Video tutorials are coming soon.
+            These learning resources will be available
+            to our guests.
+        </p>
+
+    </section>
+
+    <!-- PROTECTED STAFF DOWNLOAD -->
+
+    <section id="staff-access" class="staff-terminal">
+
+        <div class="eyebrow">
+            Journey Woodblock · ChromeHip
+        </div>
+
+        <h2>JWb Staff Access</h2>
+
+        <p>
+            Download the official JWb Cabinet Planner
+            installer for Windows.
+        </p>
+
+        <p class="instruction">
+            Enter the private invitation code issued
+            by your administrator.
+        </p>
+
+        <form
+            action="https://chromehip-updates.benjie-a3d.workers.dev/download"
+            method="POST">
+
+            <label for="invitationCode">
+                Staff Invitation Code
+            </label>
+
+            <input
+                id="invitationCode"
+                name="invitationCode"
+                type="password"
+                required
+                minlength="32"
+                maxlength="32"
+                pattern="[a-fA-F0-9]{32}"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Enter your invitation code">
+
+            <button type="submit" class="action">
+                DOWNLOAD JWB CABINET PLANNER
+            </button>
+
+        </form>
+
+        <p class="instruction">
+            After installation, use the same invitation
+            code to register your computer through
+            ChromeHip. Administrator approval is
+            required before receiving official updates.
+        </p>
+
+        <p class="instruction">
+            Keep your invitation code private.
+            Ordinary software updates will not require
+            another invitation code once your computer
+            has been authorized.
+        </p>
+
+    </section>
+
 </main>
-<footer class="footer"><a href="house-map.html">Return to the House Map</a> · House of Benjie</footer>
+
+<footer class="footer">
+
+    <a href="house-map.html">
+        Return to the House Map
+    </a>
+
+    · House of Benjie
+
+</footer>
+
 </body>
 </html>
